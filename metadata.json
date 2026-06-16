@@ -1,0 +1,6 @@
+{
+  "name": "Uzbek Monopoly",
+  "description": "Eng mukammal o'zbekcha multiplayer Monopoliya o'yini - Realtime Firebase DB, do'stlar bilan savdo operatsiyalari, kim oshdi va shanslar bilan o'ynang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
